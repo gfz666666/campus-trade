@@ -1,0 +1,2 @@
+[permissions]
+allow = ["mcp__hisma-server-puppeteer__puppeteer_navigate", "mcp__github-computer-use-mcp__list_apps"]

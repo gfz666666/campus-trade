@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎨 Pixel Wall — 像素涂鸦墙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header>
+      <h1>🎨 Pixel Wall</h1>
+      <div class="header-info">
+        <span id="online-count">🟢 1 人在线</span>
+        <span id="cooldown-indicator" class="hidden">⏳ 冷却中...</span>
+      </div>
+    </header>
+
+    <!-- Canvas container -->
+    <div id="canvas-wrapper">
+      <canvas id="pixel-canvas"></canvas>
+      <div id="canvas-overlay"></div>
+    </div>
+
+    <!-- Palette -->
+    <div id="palette">
+      <div class="palette-label">选颜色 🎨</div>
+      <div id="color-picker"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <span>🖱️ 点击画布放置像素 | 🖐️ 滚轮缩放 | ✋ 拖拽移动</span>
+      <span>⏱️ 放置冷却 5 秒</span>
+    </footer>
+
+    <!-- Toast -->
+    <div id="toast" class="hidden"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

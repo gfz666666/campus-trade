@@ -1,0 +1,16 @@
+{
+  "name": "pixel-wall",
+  "version": "1.0.0",
+  "description": "🎨 多人实时像素涂鸦墙 — a collaborative pixel art canvas inspired by r/place",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["pixel-art", "websocket", "collaborative", "canvas", "r-place"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "ws": "^8.18.0"
+  }
+}
